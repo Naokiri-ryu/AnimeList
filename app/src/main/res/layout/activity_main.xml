@@ -2,6 +2,7 @@
 <androidx.coordinatorlayout.widget.CoordinatorLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/background">
@@ -21,22 +22,38 @@
             android:paddingTop="48dp"
             android:paddingBottom="16dp">
 
-            <TextView
-                android:layout_width="wrap_content"
+            <LinearLayout
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="🎌 Anime List"
-                android:textColor="#FFFFFF"
-                android:textSize="28sp"
-                android:textStyle="bold"/>
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                tools:ignore="UseCompoundDrawables">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@mipmap/ic_launcher"
+                    android:layout_marginEnd="12dp"
+                    android:contentDescription="@string/app_logo" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/anime_list"
+                    android:textColor="#FFFFFF"
+                    android:textSize="28sp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
 
             <TextView
                 android:id="@+id/tvCount"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="0 Anime"
+                android:text="@string/_0_anime"
                 android:textColor="#9CA3AF"
                 android:textSize="13sp"
-                android:layout_marginTop="2dp"/>
+                android:layout_marginTop="2dp"
+                android:layout_marginStart="52dp"/>
 
             <!-- Search -->
             <EditText
@@ -44,8 +61,9 @@
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:layout_marginTop="14dp"
+                android:autofillHints=""
                 android:background="@drawable/bg_search"
-                android:hint="🔍  Cari anime..."
+                android:hint="@string/cari_anime"
                 android:paddingHorizontal="16dp"
                 android:textColor="@color/text_primary"
                 android:textSize="14sp"
@@ -75,7 +93,7 @@
                     android:id="@+id/chipAll"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="All"
+                    android:text="@string/all"
                     android:checked="true"
                     style="@style/Widget.MaterialComponents.Chip.Filter"/>
 
@@ -83,21 +101,21 @@
                     android:id="@+id/chipOngoing"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Ongoing"
+                    android:text="@string/ongoing"
                     style="@style/Widget.MaterialComponents.Chip.Filter"/>
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipCompleted"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Completed"
+                    android:text="@string/completed"
                     style="@style/Widget.MaterialComponents.Chip.Filter"/>
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipFavorit"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Favorit"
+                    android:text="@string/favorit"
                     style="@style/Widget.MaterialComponents.Chip.Filter"/>
 
             </com.google.android.material.chip.ChipGroup>
@@ -118,7 +136,7 @@
             android:id="@+id/tvEmpty"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="🎌\n\nTidak ada anime ditemukan\nCoba kata kunci atau filter lain"
+            android:text="@string/n_ntidak_ada_anime_ditemukan_ncoba_kata_kunci_atau_filter_lain"
             android:textAlignment="center"
             android:textColor="@color/text_secondary"
             android:textSize="15sp"
@@ -138,6 +156,6 @@
         android:src="@drawable/ic_add"
         app:backgroundTint="@color/accent"
         app:tint="@color/white"
-        android:contentDescription="Tambah Anime"/>
+        android:contentDescription="@string/tambah_anime"/>
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
