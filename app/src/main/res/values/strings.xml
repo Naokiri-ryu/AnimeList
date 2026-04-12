@@ -1,3 +1,20 @@
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="app_name">Anime List</string>
+    <string name="app_logo__">App Logo</string>
+    <string name="selamat_datang">Selamat Datang</string>
+    <string name="silakan_masuk_ke_akun_anime_list_anda">Silakan masuk ke akun Anime List Anda</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="masuk">Masuk</string>
+    <string name="belum_punya_akun_daftar_sekarang">Belum punya akun? Daftar sekarang</string>
+    <string name="app_logo">App Logo</string>
+    <string name="anime_list">Anime List</string>
+    <string name="_0_anime">0 Anime</string>
+    <string name="cari_anime" tools:ignore="TypographyEllipsis">🔍 Cari anime...</string>
+    <string name="all">All</string>
+    <string name="ongoing">Ongoing</string>
+    <string name="completed">Completed</string>
+    <string name="favorit">Favorit</string>
+    <string name="n_ntidak_ada_anime_ditemukan_ncoba_kata_kunci_atau_filter_lain">🎌\n\nTidak ada anime ditemukan\nCoba kata kunci atau filter lain</string>
+    <string name="tambah_anime">Tambah Anime</string>
 </resources>
